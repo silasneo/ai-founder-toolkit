@@ -91,7 +91,7 @@ The private repositories are used by the maintainer to develop the paid products
 ## FAQ
 
 **Is Product Architect really free?**
-Yes. Product Architect is the free DESIGN stage of the toolkit and is available from its public repository. Note that a licence for reuse and redistribution has not yet been selected — see the LICENSE.md file in that repository before reusing or sharing its content.
+Yes. Product Architect is the free DESIGN stage of the toolkit and is available from its public repository under the MIT License (see the LICENSE file in that repository). The MIT License covers Product Architect only. It does not cover the AI Founder Toolkit brand, trademarks or logos, or the paid Fundraising Copilot and AI Builder Copilot kits.
 
 **Do I need to know how to code?**
 No. The kits are written for non-technical founders. They explain technical terms in plain language and are designed to be used with general-purpose AI assistants.
@@ -118,11 +118,11 @@ The kits instruct the assistant to separate confirmed facts from assumptions and
 
 ## Status and licensing
 
-- **Product Architect:** v1.0.0 — initial public release candidate (free).
+- **Product Architect:** v1.0.0 — initial public release candidate (free, MIT License).
 - **Fundraising Copilot:** packaged as a paid kit (Nestuge purchase link pending).
 - **AI Builder Copilot:** in development.
 
-No licence has been selected for this repository. Public visibility does not by itself grant permission to reuse or redistribute its content.
+No licence has been selected for this overview repository. Its public visibility does not by itself grant permission to reuse or redistribute its content. Product Architect's MIT License applies only to the product-architect repository and its ZIP package.
 
 ---
 
