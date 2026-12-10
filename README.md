@@ -43,7 +43,7 @@ Product Architect helps founders turn rough ideas into validated product concept
 
 Fundraising Copilot helps founders build a reusable source of truth about their company, prepare founder bios, plan and draft application answers, track opportunities and deadlines, and review readiness before submitting.
 
-**Purchase: [INSERT NESTUGE FUNDRAISING COPILOT PRODUCT URL]**
+**Purchase: [Fundraising Copilot on Nestuge](https://nestuge.com/fundraising-copilot)**
 
 ### BUILD — AI Builder Copilot
 
@@ -53,7 +53,7 @@ AI Builder Copilot is **currently in development**. It is intended to help found
 
 **Purchase: [INSERT NESTUGE AI BUILDER COPILOT PRODUCT URL]**
 
-> **Maintainer note:** The two purchase links above are placeholders. Replace `[INSERT NESTUGE FUNDRAISING COPILOT PRODUCT URL]` and `[INSERT NESTUGE AI BUILDER COPILOT PRODUCT URL]` with the real Nestuge product page URLs once they are published. These are store purchase links, not GitHub links.
+> **Maintainer note:** The AI Builder Copilot purchase link above is a placeholder. Replace `[INSERT NESTUGE AI BUILDER COPILOT PRODUCT URL]` with the real Nestuge product page URL once it is published. These are store purchase links, not GitHub links.
 
 ---
 
@@ -100,7 +100,7 @@ No. The kits are written for non-technical founders. They explain technical term
 The kits are designed to work with capable general-purpose and coding assistants, such as Claude, Claude Code, ChatGPT, Codex, GitHub Copilot and Cursor. Results vary between assistants and versions, so always review the output.
 
 **Where do I buy Fundraising Copilot and AI Builder Copilot?**
-Through their Nestuge product pages. The purchase links are listed in the product sections above (to be added by the maintainer when the pages are live).
+Through their Nestuge product pages. Fundraising Copilot is available at [nestuge.com/fundraising-copilot](https://nestuge.com/fundraising-copilot). The AI Builder Copilot link will be added when it is released.
 
 **Why can't I see the Fundraising Copilot or AI Builder Copilot repositories?**
 They are private development repositories for paid products. Purchased kits are delivered as ZIP downloads through Nestuge — you do not need repository access.
@@ -119,7 +119,7 @@ The kits instruct the assistant to separate confirmed facts from assumptions and
 ## Status and licensing
 
 - **Product Architect:** v1.0.0 — initial public release candidate (free, MIT License).
-- **Fundraising Copilot:** packaged as a paid kit (Nestuge purchase link pending).
+- **Fundraising Copilot:** packaged as a paid kit, available on [Nestuge](https://nestuge.com/fundraising-copilot).
 - **AI Builder Copilot:** in development.
 
 No licence has been selected for this overview repository. Its public visibility does not by itself grant permission to reuse or redistribute its content. Product Architect's MIT License applies only to the product-architect repository and its ZIP package.
